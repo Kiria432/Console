@@ -1,0 +1,14 @@
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\bin\Debug\net8.0\GlobalPrintEmployeeProcessor.exe
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\bin\Debug\net8.0\GlobalPrintEmployeeProcessor.deps.json
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\bin\Debug\net8.0\GlobalPrintEmployeeProcessor.runtimeconfig.json
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\bin\Debug\net8.0\GlobalPrintEmployeeProcessor.dll
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\bin\Debug\net8.0\GlobalPrintEmployeeProcessor.pdb
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.AssemblyInfoInputs.cache
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.AssemblyInfo.cs
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.csproj.CoreCompileInputs.cache
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.dll
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\refint\GlobalPrintEmployeeProcessor.dll
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.pdb
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\GlobalPrintEmployeeProcessor.genruntimeconfig.cache
+C:\Users\goodi\Documents\CourseworkPRB\APP\GlobalPrintEmployeeProcessor\obj\Debug\net8.0\ref\GlobalPrintEmployeeProcessor.dll
